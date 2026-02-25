@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Haldemann & Porret SA — usinage laser de matériaux durs, céramiques techniques (Al2O3, AlN, saphir)." />
+  <title>Contact — Haldemann & Porret SA</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="icon" href="assets/img/logo.png" type="image/png" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Passer au contenu</a>
+  <header>
+    <div class="container">
+      <div class="nav">
+        <a class="brand" href="index.html" aria-label="Accueil">
+          <img src="assets/img/logo.png" alt="Logo Haldemann &amp; Porret SA" />
+        </a>
+
+        <nav class="navlinks" aria-label="Navigation principale">
+          <a data-nav href="entreprise.html">Entreprise</a>
+          <a data-nav href="produits.html">Produits</a>
+          <a data-nav href="technologie.html">Technologie</a>
+          <a data-nav href="qualite.html">Qualité</a>
+          <a data-nav href="contact.html">Contact</a>
+        </nav>
+
+        <div class="lang-toggle" aria-label="Langue">
+          <button type="button">FR</button>
+          <button type="button">DE</button>
+          <button type="button">EN</button>
+        </div>
+
+        <button class="mobile-toggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Ouvrir le menu">☰ Menu</button>
+      </div>
+
+      <nav id="mobileNav" class="mobile-nav" aria-label="Menu mobile">
+        <a data-nav href="entreprise.html">Entreprise</a>
+        <a data-nav href="produits.html">Produits</a>
+        <a data-nav href="technologie.html">Technologie</a>
+        <a data-nav href="qualite.html">Qualité</a>
+        <a data-nav href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="card pad">
+        <div class="kicker">Contact</div>
+        <h1>Contact &amp; demande de devis</h1>
+        <p class="lead">Merci d’indiquer la matière, l’épaisseur, les quantités, les tolérances et le délai souhaité.</p>
+        <div class="actions">
+          <a class="btn" href="produits.html">Produits</a>
+          <a class="btn" href="technologie.html">Technologie</a>
+        </div>
+      </div>
+      <div class="card"><img src="assets/img/contact.jpg" alt="Contact" /></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="grid2">
+      <div class="card pad">
+        <h2 style="margin-top:0">Formulaire</h2>
+        <form id="contactForm">
+          <div class="form-row">
+            <div><label class="small" for="name">Nom</label><input id="name" name="name" placeholder="Nom" required /></div>
+            <div><label class="small" for="email">Email</label><input id="email" name="email" type="email" placeholder="vous@entreprise.com" required /></div>
+          </div>
+          <div style="margin-top:12px" class="form-row">
+            <div><label class="small" for="company">Entreprise</label><input id="company" name="company" placeholder="Entreprise" /></div>
+            <div><label class="small" for="subject">Sujet</label><input id="subject" name="subject" placeholder="Devis / Question" /></div>
+          </div>
+          <div style="margin-top:12px"><label class="small" for="message">Votre demande</label>
+            <textarea id="message" name="message" placeholder="Matière, épaisseur, quantité, tolérances, délai…"></textarea>
+          </div>
+          <div style="margin-top:12px"><button class="btn primary" type="submit">Envoyer</button></div>
+          <div id="formResult" class="small" style="display:none; margin-top:10px"></div>
+        </form>
+      </div>
+
+      <div class="card pad">
+        <h2 style="margin-top:0">Coordonnées</h2>
+        <p class="lead">Rue du Temple 16<br/>CH‑2416 Les Brenets</p>
+        <table class="table"><tbody>
+          <tr><th style="width:38%">Téléphone</th><td>+41 (0)32 932 16 23</td></tr>
+          <tr><th>Fax</th><td>+41 (0)32 932 16 25</td></tr>
+          <tr><th>TVA</th><td>CHE‑103.458.867 TVA</td></tr>
+        </tbody></table>
+      </div>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/img/logo.png" alt="Logo" style="height:44px; width:auto" />
+          <hr class="sep"/>
+          <div class="small">
+            Rue du Temple 16 • CH‑2416 Les Brenets<br/>
+            Tél : +41 (0)32 932 16 23 • Fax : +41 (0)32 932 16 25<br/>
+            CHE‑103.458.867 TVA
+          </div>
+        </div>
+        <div>
+          <strong>Pages</strong><br/>
+          <a href="entreprise.html">Entreprise</a><br/>
+          <a href="produits.html">Produits</a><br/>
+          <a href="technologie.html">Technologie</a><br/>
+          <a href="qualite.html">Qualité</a><br/>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div>
+          <strong>Images</strong><br/>
+          <div class="small">
+          </div>
+        </div>
+      </div>
+      <hr class="sep"/>
+      <div class="small">© <span id="y"></span> Haldemann &amp; Porret SA</div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
